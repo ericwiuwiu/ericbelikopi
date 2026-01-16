@@ -1,0 +1,490 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background:linear-gradient(to right , brown, black, white);
+  background-size: contain;
+  background-attachment: fixed;
+}
+ul {
+  text-align: right;
+  display:flex;
+  list-style: none;
+  gap: 35px;
+  justify-content: flex-end;
+}
+.logo-img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.daftar {
+  border: 2px solid black;
+  border-radius: 15px;
+  background-color: rgb(223, 230, 235);
+  height: 100px;
+}
+.menu {
+  margin-left: 80px;
+  margin-top: 0px;
+}
+.box-text {
+  text-align: center;
+  border: 2px solid black;
+  border-radius: 15px;
+  background-color: antiquewhite;
+  padding: 10px;
+  margin-top: 20px;
+  font-family: sans-serif;
+}
+.navbar a {
+  background-color:rgb(223, 230, 235);
+  position: relative;
+  left: 0px;
+  top: -100px;
+  left: -80px;
+  padding: 10px 10px;
+  display: block;
+  text-decoration: none;
+  font-family: serif;
+  font-size: large;
+  transition: 0.2s;
+}
+.navbar a:hover {
+  color: black;
+  text-shadow: 0 0 10px black;
+}
+.home {
+  color: aliceblue;
+  text-align: center;
+  text-decoration: solid;
+  text-decoration: dotted;
+  transition: 0.2s;
+  font-size: large;
+}
+.home:hover {
+  color: greenyellow;
+  text-shadow: 0 0 10px greenyellow;
+}
+.logo-2 {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.awal1 {
+  border: 2px solid black;
+  border-radius: 15px;
+  height: 300px;
+  position: relative;
+  margin-left: 100px;
+  margin-top: -800px;
+  transition: 0.3s ease;
+}
+.awal1:hover {
+  background-color: rgb(62, 7, 7);
+  transform: scale(1.1);
+}
+.awal2 {
+  border: 2px solid black;
+  border-radius: 15px;
+  height: 250px;
+  margin-left: 750px;
+  margin-top: -390px;
+  transition: 0.3s ease;
+}
+.awal2:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.owner {
+  border: 2px solid black;
+  border-radius: 15px;
+  width: 400px;
+  margin-left: 650px;
+  margin-top: 20px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px white;
+}
+.owner:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.profil {
+  text-align: center;
+}
+
+.sejarah {
+  border: 1px solid black;
+  border-radius: 15px;
+  background-color: gray;
+  text-align: center;
+  color: white;
+  transition: 0.2s;
+}
+.sejarah:hover {
+  color: white;
+  text-shadow: 0 0 10px white;
+}
+
+.visi {
+  text-align: center;
+  font-size: larger;
+  display: inline-block;
+  height: 200px;
+  width: 300px;
+ margin-right: 950px;
+ margin-top: 80px;
+  transition: 0.2s;
+}
+.visi:hover {
+  color: aquamarine;
+  text-shadow: 0 0 10px aquamarine ;
+}
+.misi {
+  text-align: center;
+  margin-left: 850px;
+  margin-top: -370px;
+  font-size: large;
+  transition: 0.2s;
+}
+.misi:hover {
+  color: yellowgreen;
+  text-shadow: 0 0 10px yellowgreen;
+}
+.toko {
+  border: 2px solid black;
+  border-radius: 15px;
+  height: 350px;
+  margin-right: 20px;
+  margin-top: 100px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px white;
+}
+.toko:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.toko2 {
+  border: 2px solid black;
+  border-radius: 15px;
+  height: 300px;
+  width: 450px;
+  margin-left: 100px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px white;
+}
+.toko2:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.toko3 {
+  border: 2px solid black;
+  border-radius: 15px;
+  height: 300px;
+  width: 300px;
+  margin-left: 70px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px white;
+}
+.toko3:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.kopi-avocado {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-top: 80px;
+  margin-left: 150px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu1 {
+  color: white;
+  margin-left: 240px;
+}
+.kopi-avocado:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.kopi-susubandung {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 500px;
+  margin-top: -650px;
+  margin-bottom: 65px;
+
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu2 {
+  color: white;
+  margin-left: 570px;
+  margin-top: -70px;
+}
+.kopi-susubandung:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.strawberry {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 850px;
+  margin-top: -600px;
+  margin-bottom: 65px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu3 {
+  color: white;
+  margin-left: 950px;
+  margin-top: -70px;
+}
+.strawberry:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.kopi-susunusantara {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 120px;
+  margin-left: 1200px;
+  margin-top: -580px;
+  margin-bottom: 70px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu4 {
+  color: white;
+  margin-left: 1290px;
+  margin-top: -80px;
+}
+.kopi-susunusantara:hover {
+  background-color: black;
+  transform: scale(1.1);  
+}
+.cheese-milktea {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 150px;
+  margin-top: 80px;
+  margin-bottom: 50px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu5 {
+  color: white;
+  margin-left: 230px;
+  margin-top: -60px;
+}
+.cheese-milktea:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.cookies-cream {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 500px;
+  margin-top: -260px;
+  margin-bottom: 60px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu6 {
+  color: white;
+  margin-left: 570px;
+  margin-top: -60px;
+}
+.cookies-cream:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.matcha {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 850px;
+  margin-top: -280px;
+  margin-bottom: 70px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu7 {
+  color: white;
+  margin-left: 960px;
+  margin-top: -70px;
+}
+.matcha:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.ropang {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 180px;
+  width: 270px;
+  margin-left: 1200px;
+  margin-top: -280px;
+  margin-bottom: 70px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.menu8 {
+  color: white;
+  margin-left: 1260px;
+  margin-top: -70px;
+}
+.ropang:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.utama {
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 980px;
+  width: 1070px;
+  margin-left: 300px;
+  margin-top: 180px;
+  margin-bottom: 70px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.utama:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+
+.nama-pemesan {
+  border: 2px solid black;
+  border-radius: 15px;
+  font-size: 20px;
+  margin: 80px auto;
+  padding: 25px;
+  width: 560px;
+  text-align: center;
+  color: white;
+  margin-top: 100px;
+  background: linear-gradient(to right, black,orange, grey);
+  box-shadow: 0 10px 20px white;
+}
+.nama-pemesan label {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 0 0 8px white;
+}
+.nama-pemesan input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+  box-shadow: inset 0 0 5px white;
+}
+.nama-pemesan input:hover {
+  transform: translateY(-2px);
+}
+.nama-pemesan input:focus {
+  outline: none;
+  transform: translateY(-4px);
+  box-shadow: 0 0 12px white;
+}
+.button {
+  margin-top: 20px;
+  padding: 12px 40px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color:#e67e22;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0  10px white;
+}
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px white;
+}
+.ig-logo {
+  border: 1px solid black;
+  border-radius: 50px;
+  height: 100px;
+  width: 100px;
+  margin-left: 550px;
+  margin-top: -50px;
+  margin-bottom: 75px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.ig-logo:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+
+.wa-logo {
+  border: 1px solid black;
+  border-radius: 50px;
+  height: 100px;
+  width: 100px;
+  margin-left: 350px;
+  margin-top: -600px;
+  margin-bottom: 65px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.wa-logo:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.akhir {
+  border: 1px solid black;
+  text-align: center;
+  color: white;
+  background:linear-gradient(to right, grey, black, white);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px white;
+}
+.logo-last {
+  border: 1px solid black;
+  border-radius: 50px;
+  height: 100px;
+  width: 100px;
+  margin-left: 40px;
+  margin-top: -200px;
+  margin-bottom: 65px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.logo-last:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.logo-last2 {
+  border: 1px solid black;
+  border-radius: 50px;
+  height: 100px;
+  width: 100px;
+  margin-left: 1370px;
+  margin-top: -200px;
+  margin-bottom: 65px;
+  box-shadow: 0 10px 20px white;
+  transition: 0.3s;
+}
+.logo-last2:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
